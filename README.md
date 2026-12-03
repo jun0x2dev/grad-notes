@@ -42,6 +42,7 @@
 - [6주차: 인코더의 마지막 벡터 하나에 다 담지 말고, 필요할 때 직접 보러 간다](./2026-2/nlp/06-seq2seq-machine-translation-and-attention.md)
 - [10주차: 순환을 걷어내고 셀프 어텐션만 남기면 세 가지 구멍이 생긴다](./2026-2/nlp/10-self-attention-and-transformer-decoder.md)
 - [13주차: 다음 단어를 맞히던 언어 모델이 지시를 따르고 사람이 선호하는 답을 내도록 추가 학습한다](./2026-2/nlp/13-post-training-instruction-tuning-and-rlhf.md)
+- [14주차: 보상 모델의 점수만 쫓으면 모델이 망가져서, 보상 모델 없이 선호 쌍으로 직접 학습하는 DPO가 나왔다](./2026-2/nlp/14-reward-hacking-dpo-and-preference-data.md)
 
 ### 2026년 1학기
 
